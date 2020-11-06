@@ -2,7 +2,7 @@ Welcome to the winger wiki!
 
 ## Updates
 
-[[Stashing windows: A roadmap|stashing-windows-roadmap]]
+[[Coming soon: Stash windows|coming-soon-stash-windows]]
 *WIP*
 
 [[Documentation is hard|documentation-is-hard]]
