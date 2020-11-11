@@ -3,7 +3,7 @@ Welcome to the winger wiki!
 ## Updates
 
 [[Coming soon: Stash windows|coming-soon:-stash-windows]]
-*WIP*
+*9 November 2020*
 
 [[Documentation is hard|documentation-is-hard]]
 *6 October 2020*
