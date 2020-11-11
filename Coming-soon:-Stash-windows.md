@@ -24,4 +24,4 @@ Thanks for your patience.
 
 There are many browser extensions that provide this type of functionality, also often called "saving" windows/tabs. They implement it in various ways; many use bookmarking, some use local storage (internal data accessible only by the extension), some simply export/import text lists of urls. (OneTab, for example, mixes the latter two.)
 
-There was a moment when I thought: maybe I should just point people to these other extensions which can already do the job well, and avoid bloating Winger. But I realised the convenience of skipping an entire step of meaningfully naming a saved window &ndash; because you've already named it, right? &ndash; is too useful to pass up. So here we are.
+There was a moment when I thought: maybe I should just point people to these other extensions which can already do the job well, and avoid bloating Winger. But I realised the convenience of skipping an entire step of meaningfully naming a saved window &ndash; because you've already named it, right? &ndash; is too useful to pass up. So here we are. Let me give us what we all want.
