@@ -15,7 +15,7 @@ In this two-small-kids no-daycares-open stay-at-home-dad pandemic life, developm
 - Unstash window command in the bookmark context menu
 - Stash tab(s) command in the bookmark context menu
 - Preserve some tab state like pinned, reader view, parent-child relationships, etc.
-- Stashed-windows within stashed-windows: Window groups
+- Nested stashed-windows: Window groups
 - Settings and customisations
 
 Thanks for your patience.
