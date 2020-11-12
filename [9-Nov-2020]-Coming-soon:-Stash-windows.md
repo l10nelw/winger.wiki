@@ -4,7 +4,7 @@ What do you do when you have too many windows, but you're not ready to ditch any
 
 I've received feedback from Winger users requesting some new capabilities; in particular, "hiding" windows and "grouping" windows. I think stashing can meet these needs.
 
-I consider *stashing windows* to be a monumentally important addition to Winger's repertoire. Probably. I've been dreaming it up for a long time, over how it would work, how it would fit within Winger, and what new possibilities could open up. Besides decluttering your workspace and your Winger panel, yes, it might actually allow for a makeshift window-grouping system.
+I consider *stashing windows* to be a monumentally important addition to Winger's repertoire. Probably. Been dreaming it up for a long time, over how it would work, how it would fit within Winger, and what new possibilities could open up. Besides decluttering your workspace and your Winger panel, yes, it might actually allow for a makeshift window-grouping system.
 
 ### A roadmap, kind of
 
