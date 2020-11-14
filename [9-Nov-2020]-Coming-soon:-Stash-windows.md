@@ -18,6 +18,8 @@ In this two-small-kids no-daycares-open stay-at-home-dad pandemic life, developm
 - Nested stashed-windows: Window groups
 - Settings and customisations
 
+**Be warned** though, some of these new changes might be tentative, experimental and impermanent.
+
 Thanks for your patience.
 
 ### Similar solutions
