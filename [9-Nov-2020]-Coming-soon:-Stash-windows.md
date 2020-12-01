@@ -22,7 +22,7 @@ In this two-small-kids no-daycares-open stay-at-home-dad pandemic life, developm
 
 Thanks for your patience.
 
-### Similar solutions
+### Other extensions
 
 There are many browser extensions that provide this type of functionality, implemented in various ways, also often called "saving" windows/tabs.
 
