@@ -1,4 +1,4 @@
-Winger 2.0 works better, loads faster[^1] and looks nicer. Here's how.
+Winger 2.0 works better, loads faster and looks nicer. Here's how.
 
 ### Simplified and streamlined
 
@@ -51,6 +51,4 @@ If it conflicts with another extension's keyboard shortcut, let's say Tree Style
 ## Enjoy!
 
 And apologies for the long wait.
-
-[^1] Note that if you ever find the Winger panel lagging, the issue is likely with the browser or OS. A restart of either should be in order.
 
