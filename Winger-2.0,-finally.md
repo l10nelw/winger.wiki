@@ -22,13 +22,13 @@ Holding the down/up key now traverses through the names continuously, as you'd e
 
 Winger 1.x named every window, if not with a user-set name, then with a default name like "Window 1", automatically. Winger 2.0 drops this behaviour; no name from you means no name. This avoids unwanted overrides for first-time users trying out Winger who happen to use other extensions that also modify window titles.
 
-A future version of Winger may, ideally, detect and accommodate any window titles modified by other extensions.
+TODO: A future version of Winger may, ideally, detect and accommodate any window titles modified by other extensions.
 
 ### /new, /kick and /pop commands
 
 Early in Winger 2.0's development, I came up with `/pop` for creating new windows with currently selected tabs, effectively the keyboard equivalent of dragging tabs off a window. Later, [spire-carlos](https://github.com/l10nelw/winger/issues/12) independently suggested `/new` for creating a new window, which can be modified with Ctrl/Shift to send/bring tabs to it. That latter part is very Winger, I like it, thanks Carlos -- also `/new`+bring = `/pop` -- so I included it, and for completeness created `/kick` as the `/new`+send counterpart as well.
 
-For future updates, there are plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
+TODO: There are plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
 
 ### Dark theme
 
