@@ -46,7 +46,7 @@ That's it for now; much is still under development so nothing of the ["grand vis
 
 The default keyboard shortcut to open the popup panel is now F1, which should be more ergonomic than the previous Alt+W, especially as a frequently used shortcut. This applies to new users; if you've been using Winger 1.x, your keyboard shortcut will remain unchanged.
 
-If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, well let mc4ck4 e tell you what I did: I remapped Tree Style Tabs' sidebar toggling to Shift+F1, since I use it far less often than I do Winger's popup panel.
+If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, well let me tell you what I did: I remapped Tree Style Tabs' sidebar toggling to Shift+F1, since I use it far less often than I do Winger's popup panel.
 
 ## Enjoy!
 
