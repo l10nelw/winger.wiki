@@ -2,7 +2,9 @@ Winger 2.0 works better, loads faster and looks nicer. Here's how.
 
 ### Simplified and streamlined
 
-Winger has been extensively refactored, made leaner, less buggy, and more elegant. To serve that end some things were dropped. Low-value features and cruft were shed e.g. showing the titles of active tabs of each window in edit mode.
+Winger has been extensively refactored, made leaner, less buggy, and more elegant.
+
+Low-value features and cruft were shed e.g. showing the titles of active tabs of each window in edit mode.
 
 To reduce unnecessary complexity, some options are no more e.g. you had a choice between allow, disallow and partially allow sending/bringing pinned tabs -- now it's just allow, same as native pinned tab behaviour. Options to remove every panel button are gone (meaning no minimalist panel; let me know if you miss it), but so are the less-frequently-used edit and settings buttons.
 
