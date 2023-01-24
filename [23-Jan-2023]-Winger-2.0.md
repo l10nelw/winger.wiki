@@ -18,7 +18,11 @@ While edit buttons are gone, other ways to enter edit mode have been improved. Y
 
 Yup, you can now filter in edit mode.
 
-Holding the down/up key now traverses through the names continuously, as you'd expect. Invalid or duplicate names no longer stop you in your tracks; when de-targeted they are simply reverted. Saving a valid name will indicate success so you know when it sticks. All this is hopefully a far better user experience.
+Holding the up or down key now traverses through the names continuously, as you'd expect. Invalid or duplicate names no longer stop you in your tracks; when de-targeted they are simply reverted. Saving a valid name will indicate success so you know when it sticks. All this is hopefully a far better user experience.
+
+## Smarter traversal
+
+Speaking of better user experience: In a scrolling panel (with a dozen or more windows), up/down keys now "scroll ahead" before you reach the visible top/bottom of the list.
 
 ### No more auto-naming
 
