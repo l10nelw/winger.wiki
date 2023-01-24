@@ -6,7 +6,7 @@ Winger has been extensively refactored, made leaner, less buggy, and more elegan
 
 Low-value features and cruft were shed e.g. showing the titles of active tabs of each window in edit mode.
 
-To reduce unnecessary complexity, some options are no more e.g. you had a choice between allow, disallow and partially allow sending/bringing pinned tabs -- now it's just allow, same as native pinned tab behaviour. Options to remove every panel button are gone (meaning no minimalist panel; let me know if you miss it), but so are the less-frequently-used edit and settings buttons.
+To reduce unnecessary complexity, some options are no more e.g. you had a choice between allow, disallow and partially allow sending/bringing pinned tabs – now it's just allow, same as native pinned tab behaviour. Options to remove every panel button are gone (meaning no minimalist panel; let me know if you miss it), but so are the less-frequently-used edit and settings buttons.
 
 Many things behind the scenes are also done more efficiently. The most obvious one is the popup panel that now renders (and opens) considerably faster than before.
 
@@ -20,7 +20,7 @@ Yup, you can now filter in edit mode.
 
 Holding the up or down key now traverses through the names continuously, as you'd expect. Invalid or duplicate names no longer stop you in your tracks; when de-targeted they are simply reverted. Saving a valid name will indicate success so you know when it sticks. All this is hopefully a far better user experience.
 
-## Smarter traversal
+### Smarter traversal
 
 Speaking of better user experience: In a scrolling panel (with a dozen or more windows), up/down keys now "scroll ahead" before you reach the visible top/bottom of the list.
 
@@ -32,7 +32,7 @@ TODO: A future version of Winger may, ideally, detect and accommodate any window
 
 ### /new, /kick and /pop commands
 
-Early in Winger 2.0's development, I came up with `/pop` for creating new windows with currently selected tabs, effectively the keyboard equivalent of dragging tabs off a window. Later, [spire-carlos](https://github.com/l10nelw/winger/issues/12) independently suggested `/new` for creating a new window, which can be modified with Ctrl/Shift to send/bring tabs to it. That latter part is very Winger, I like it, thanks Carlos -- also `/new`+bring = `/pop` -- so I included it, and for completeness created `/kick` as the `/new`+send counterpart as well.
+Early in Winger 2.0's development, I came up with `/pop` for creating new windows with currently selected tabs, effectively the keyboard equivalent of dragging tabs off a window. Later, [spire-carlos](https://github.com/l10nelw/winger/issues/12) independently suggested `/new` for creating a new window, which can be modified with Ctrl/Shift to send/bring tabs to it. That latter part is very Winger, I like it, thanks Carlos – also `/new`+bring = `/pop` – so I included it, and for completeness created `/kick` as the `/new`+send counterpart as well.
 
 TODO: There are plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
 
