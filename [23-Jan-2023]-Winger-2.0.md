@@ -36,13 +36,19 @@ Early in Winger 2.0's development, I came up with `/pop` for creating new window
 
 TODO: There are plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
 
-### Preserve window-row order between sessions
+### Preserve row order between sessions
 
-Winger now remembers the last-focused times of windows even after browser shutdowns, restarts or crashes.
+Winger now remembers the last-focused times of windows even after browser shutdowns or crashes.
 
 ### Dark theme
 
 Yes!
+
+### New default keyboard shortcut
+
+The default keyboard shortcut to open the popup panel is now F1, which should be more ergonomic than the previous Alt+W, especially as a frequently used shortcut. This applies to new users; if you've been using Winger 1.x, your keyboard shortcut will remain unchanged.
+
+If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, well let me tell you what I did: I remapped Tree Style Tabs' sidebar toggling to Shift+F1, since I use it far less often than I do Winger's popup panel.
 
 ### Minor updates for stashing
 
@@ -51,12 +57,6 @@ Stashing and unstashing now have "non-destructive" variations: `/stash` Shift+En
 Stashing a window used to remove the resulting Recently Closed Window entry (so that the list only contained windows that you specifically closed); this has been reverted. Because one, defaults are simpler. Two, a backup is always worth taking up an entry. Three, I might leverage them to improve the unstashing mechanism in the future.
 
 That's it for now; much is still under development so nothing of the ["grand vision"](https://github.com/l10nelw/winger/wiki/%5B9-Nov-2020%5D-Coming-soon%3A-Stash-windows) will be seen yet.
-
-### New default keyboard shortcut
-
-The default keyboard shortcut to open the popup panel is now F1, which should be more ergonomic than the previous Alt+W, especially as a frequently used shortcut. This applies to new users; if you've been using Winger 1.x, your keyboard shortcut will remain unchanged.
-
-If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, well let me tell you what I did: I remapped Tree Style Tabs' sidebar toggling to Shift+F1, since I use it far less often than I do Winger's popup panel.
 
 ## Enjoy!
 
