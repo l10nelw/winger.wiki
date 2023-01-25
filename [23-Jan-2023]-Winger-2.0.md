@@ -36,6 +36,10 @@ Early in Winger 2.0's development, I came up with `/pop` for creating new window
 
 TODO: There are plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
 
+### Preserve window-row order between sessions
+
+Winger now remembers the last-focused times of windows even after browser shutdowns, restarts or crashes.
+
 ### Dark theme
 
 Yes!
