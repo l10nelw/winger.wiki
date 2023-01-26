@@ -38,7 +38,7 @@ TODO: There are plans to add a GUI method to perform these actions, and the abil
 
 ### Preserve row order between sessions
 
-Winger now remembers the last-focused times of windows even after browser shutdowns or crashes.
+Winger now remembers the last-focused times of windows even after browser shutdowns and crashes.
 
 ### Dark theme
 
@@ -58,7 +58,7 @@ Stashing a window used to remove the resulting Recently Closed Window entry (so 
 
 That's it for now; much is still under development so nothing of the ["grand vision"](https://github.com/l10nelw/winger/wiki/%5B9-Nov-2020%5D-Coming-soon%3A-Stash-windows) will be seen yet.
 
-## Enjoy!
+### Enjoy!
 
 And apologies for the long wait.
 
