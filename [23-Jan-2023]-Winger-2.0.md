@@ -8,6 +8,8 @@ Low-value features and cruft were shed e.g. showing the titles of active tabs of
 
 To reduce unnecessary complexity, some options are no more e.g. you had a choice between allow, disallow and partially allow sending/bringing pinned tabs – now it's just allow, same as native pinned tab behaviour. Options to remove every panel button are gone (meaning no minimalist panel; let me know if you miss it), but so are the less-frequently-used edit and settings buttons.
 
+*Update v2.0.1: Options to toggle send/bring buttons are back by request.*
+
 Many things behind the scenes are also done more efficiently. The most obvious one is the popup panel that now renders (and opens) considerably faster than before.
 
 A neater, tighter Winger is also better prepared for the future, with high-impact features and updates to come.
@@ -22,7 +24,7 @@ Holding the up or down key now traverses through the names continuously, as you'
 
 ### Smarter traversal
 
-Speaking of better user experience: In a scrolling panel (with a dozen or more windows), up/down keys now "scroll ahead" before you reach the visible top/bottom of the list.
+Speaking of better user experience: In a scrolling panel (with a dozen or more windows), <kbd>Up</kbd>/<kbd>Down</kbd> keys now "scroll ahead" before you reach the visible top/bottom of the list.
 
 ### No more auto-naming
 
@@ -32,13 +34,13 @@ TODO: A future version of Winger may, ideally, detect and accommodate any window
 
 ### /new, /kick and /pop commands
 
-Early in Winger 2.0's development, I came up with `/pop` for creating new windows with currently selected tabs, effectively the keyboard equivalent of dragging tabs off a window. Later, [spire-carlos](https://github.com/l10nelw/winger/issues/12) independently suggested `/new` for creating a new window, which can be modified with Ctrl/Shift to send/bring tabs to it. That latter part is very Winger, I like it, thanks Carlos – also `/new`+bring = `/pop` – so I included it, and for completeness created `/kick` as the `/new`+send counterpart as well.
+Early in Winger 2.0's development, I came up with `/pop` for creating new windows with currently selected tabs, effectively the keyboard equivalent of dragging tabs off a window. Later, [spire-carlos](https://github.com/l10nelw/winger/issues/12) independently suggested `/new` for creating a new window, which can be modified with <kbd>Ctrl</kbd>/<kbd>Shift</kbd> to send/bring tabs to it. That latter part is very Winger, I like it, thanks Carlos – also `/new`+bring = `/pop` – so I included it, and for completeness created `/kick` as the `/new`+send counterpart as well.
 
-TODO: There are plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
+TODO: There are tentative plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
 
 ### Preserve row order between sessions
 
-Winger now remembers the last-focused times of windows even after browser shutdowns and crashes.
+Winger now remembers the last-focused times of windows after browser shutdowns and even crashes.
 
 ### Dark theme
 
@@ -46,17 +48,17 @@ Yes!
 
 ### New default keyboard shortcut
 
-The default keyboard shortcut to open the popup panel is now F1, which should be more ergonomic than the previous Alt+W, especially as a frequently used shortcut. This applies to new users; if you've been using Winger 1.x, your keyboard shortcut will remain unchanged.
+The default keyboard shortcut to open the popup panel is now <kbd>F1</kbd>, which should be more ergonomic than the previous <kbd>Alt</kbd>+<kbd>W</kbd>, especially as a frequently used shortcut. This applies to new users; if you've been using Winger 1.x, your keyboard shortcut will remain unchanged.
 
-If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, well let me tell you what I did: I remapped Tree Style Tabs' sidebar toggling to Shift+F1, since I use it far less often than I do Winger's popup panel.
+If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, well let me tell you what I did: I remapped Tree Style Tabs' sidebar toggling to <kbd>Shift</kbd>+<kbd>F1</kbd>, since I use it far less often than I do Winger's popup panel.
 
 ### Minor updates for stashing
 
-Stashing and unstashing now have "non-destructive" variations: `/stash` Shift+Enter will not close the window, and Shift+clicking the Unstash menu command will not delete the bookmark folder or bookmark.
+Stashing and unstashing now have "non-destructive" variations: `/stash` <kbd>Shift</kbd>+<kbd>Enter</kbd> will not close the window, and <kbd>Shift</kbd>+clicking the Unstash menu command will not delete the bookmark folder or bookmark.
 
-Stashing a window used to remove the resulting Recently Closed Window entry (so that the list only contained windows that you specifically closed); this has been reverted. Because one, defaults are simpler. Two, a backup is always worth taking up an entry. Three, I might leverage them to improve the unstashing mechanism in the future.
+Stashing a window used to remove the resulting Recently Closed Window entry (so that the list only contained windows that you specifically closed); this has been reverted. Because one, default behaviour is simpler. Two, a backup is always worth taking up an entry. Three, I might leverage them to improve the unstashing mechanism in the future.
 
-That's it for now; much is still under development so nothing of the ["grand vision"](https://github.com/l10nelw/winger/wiki/%5B9-Nov-2020%5D-Coming-soon%3A-Stash-windows) will be seen yet.
+That's it for now about stashing; much is still under development so nothing of the ["grand vision"](https://github.com/l10nelw/winger/wiki/%5B9-Nov-2020%5D-Coming-soon%3A-Stash-windows) will be seen yet.
 
 ### Enjoy!
 
