@@ -6,9 +6,9 @@ Winger has been extensively refactored, made leaner, less buggy, and more elegan
 
 Low-value features and cruft were shed e.g. showing the titles of active tabs of each window in edit mode.
 
-To reduce unnecessary complexity, some options are no more e.g. you had a choice between allow, disallow and partially allow sending/bringing pinned tabs – now it's just allow, same as native pinned tab behaviour. Options to remove every panel button are gone (meaning no minimalist panel; let me know if you miss it), but so are the less-frequently-used edit and settings buttons.
+To reduce unnecessary complexity, some options are no more e.g. you had a choice between allow, disallow and partially allow sending/bringing pinned tabs – now it's just allow, same as native pinned tab behaviour. ~~Options to remove every panel button are gone (meaning no minimalist panel; let me know if you miss it)~~\*, but so are the less-frequently-used edit and settings buttons.
 
-*Update v2.0.1: Options to toggle send/bring buttons are back by request.*
+*\*Update v2.0.1: Options to toggle send/bring buttons are back by request.*
 
 Many things behind the scenes are also done more efficiently. The most obvious one is the popup panel that now renders (and opens) considerably faster than before.
 
@@ -40,7 +40,7 @@ TODO: There are tentative plans to add a GUI method to perform these actions, an
 
 ### Preserve row order between sessions
 
-Winger now remembers the last-focused times of windows after browser shutdowns and even crashes.
+Winger now remembers the last-focused times of windows, which are recalled after browser shutdowns and even crashes.
 
 ### Dark theme
 
@@ -50,13 +50,13 @@ Yes!
 
 The default keyboard shortcut to open the popup panel is now <kbd>F1</kbd>, which should be more ergonomic than the previous <kbd>Alt</kbd>+<kbd>W</kbd>, especially as a frequently used shortcut. This applies to new users; if you've been using Winger 1.x, your keyboard shortcut will remain unchanged.
 
-If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, well let me tell you what I did: I remapped Tree Style Tabs' sidebar toggling to <kbd>Shift</kbd>+<kbd>F1</kbd>, since I use it far less often than I do Winger's popup panel.
+(If it conflicts with another extension's keyboard shortcut, let's say Tree Style Tabs, you can always choose another shortcut for either Winger or the other extension. e.g. I did the latter, remapped Tree Style Tabs' sidebar toggling to <kbd>Shift</kbd>+<kbd>F1</kbd>, since I use it far less often than I do Winger's popup panel.)
 
 ### Minor updates for stashing
 
 Stashing and unstashing now have "non-destructive" variations: `/stash` <kbd>Shift</kbd>+<kbd>Enter</kbd> will not close the window, and <kbd>Shift</kbd>+clicking the Unstash menu command will not delete the bookmark folder or bookmark.
 
-Stashing a window used to remove the resulting Recently Closed Window entry (so that the list only contained windows that you specifically closed); this has been reverted. Because one, default behaviour is simpler. Two, a backup is always worth taking up an entry. Three, I might leverage them to improve the unstashing mechanism in the future.
+Stashing a window used to delete the resulting Recently Closed Window entry (so that the list only contained windows you specifically closed); this has been reverted. Because one, default behaviour is simpler. Two, a backup is always worth taking up an entry. Three, I might leverage them to improve the unstashing mechanism in the future.
 
 That's it for now about stashing; much is still under development so nothing of the ["grand vision"](https://github.com/l10nelw/winger/wiki/%5B9-Nov-2020%5D-Coming-soon%3A-Stash-windows) will be seen yet.
 
