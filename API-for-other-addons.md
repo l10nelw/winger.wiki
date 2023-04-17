@@ -28,9 +28,9 @@ const windowInfos = await browser.runtime.sendMessage('winman@lionelw', {
 
   What specific information is being requested, specified as an array of keys to look up. Available keys are:
 
-  - `'givenName'` - Name of a window, assigned by the user via Winger.
-  - `'lastFocused'` - The last epoch time a window was focused, as recorded by Winger.
-  - `'firstSeen'` - The epoch time a window was created while Winger was active, or otherwise the first time a window was encountered by Winger.
+  - `'givenName'` – Name of a window, assigned by the user via Winger
+  - `'lastFocused'` – The last epoch time a window was focused, as recorded by Winger
+  - `'firstSeen'` – The epoch time a window was created while Winger was active, or otherwise the first time a window was encountered by Winger
 
 - `windowIds` (optional)
 
