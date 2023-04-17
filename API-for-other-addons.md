@@ -2,6 +2,8 @@ This document assumes familiarity with web extension development.
 
 ## Request information about windows from Winger
 
+Winger manages and stores data associated with windows; this data can be accessed by other extensions via this API.
+
 ### Examples
 
 Get names of all open windows:
