@@ -1,6 +1,6 @@
 This document assumes familiarity with web extension development.
 
-## Request data about windows from Winger
+## Request information about windows from Winger
 
 Winger manages and stores certain data associated with windows; this data can be accessed by other extensions via this API.
 
@@ -24,11 +24,11 @@ const windowInfos = await browser.runtime.sendMessage('winman@lionelw', {
 
 ### Syntax
 
-`'winman@lionelw'` is Winger's extension ID. A data request requires `type: 'info'` in the message object.
+`'winman@lionelw'` is Winger's extension ID. An information request requires `type: 'info'` in the message object.
 
 - `properties`
 
-  What specific data is being requested, specified as an array of keys to look up. Available keys are:
+  What specific information is being requested, specified as an array of keys to look up. Available keys are:
 
   - `'givenName'` – Name of a window, assigned by the user via Winger
   - `'lastFocused'` – The last epoch time a window was focused, as recorded by Winger
@@ -36,7 +36,7 @@ const windowInfos = await browser.runtime.sendMessage('winman@lionelw', {
 
 - `windowIds` (optional)
 
-  An array of window IDs. If absent, request data for all open windows.
+  An array of window IDs. If absent, request information for all open windows.
 
 ### Return value
 
