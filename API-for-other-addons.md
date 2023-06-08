@@ -12,6 +12,12 @@ const windowInfos = await browser.runtime.sendMessage('winman@lionelw', {
   type: 'info', 
   properties: ['givenName'],
 });
+// [
+//   { id: 3, givenName: 'Big Project' },
+//   { id: 5, givenName: 'Socials' },
+//   { id: 7, givenName: 'toread' },
+//   { id: 9, givenName: '🚗 June roadtrip' },
+// ]
 ```
 Get a window's name and last-focused time:
 ```js
@@ -20,24 +26,27 @@ const windowInfos = await browser.runtime.sendMessage('winman@lionelw', {
   properties: ['givenName', 'lastFocused'],
   windowIds: [3],
 });
+// [ { id: 3, givenName: 'Big Project', lastFocused: 1686186776834 } ]
 ```
 
 ### Syntax
 
-`'winman@lionelw'` is Winger's extension ID. An information request requires `type: 'info'` in the message object.
+We use [runtime.sendMessage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/runtime/sendMessage) to send a request to Winger, whose extension ID is `'winman@lionelw'`.
+
+The request object should contain a `type: 'info'` property, and at least one of the following properties:
 
 - `properties`
 
-  What specific information is being requested, specified as an array of keys to look up. Available keys are:
+  An array of window properties to request. The following are available:
 
   - `'givenName'` – Name of a window, assigned by the user via Winger
-  - `'lastFocused'` – The last epoch time a window was focused, as recorded by Winger
-  - `'firstSeen'` – The epoch time a window was created while Winger was active, or otherwise the first time a window was encountered by Winger
+  - `'lastFocused'` – The last epoch time a window received focus, as recorded by Winger
+  - `'firstSeen'` – The epoch time a window was created while Winger was active, or otherwise, the first time a window was encountered by Winger
 
 - `windowIds` (optional)
 
-  An array of window IDs. If absent, request information for all open windows.
+  An array of window IDs. If absent, requests data for all windows.
 
 ### Return value
 
-A Promise that fulfills with an array of window objects, each containing the window ID and the requested properties.
+A Promise that fulfills with an array of window objects, each containing a window ID and requested properties.
