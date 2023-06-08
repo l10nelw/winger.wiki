@@ -2,7 +2,7 @@ This document assumes familiarity with web extension development.
 
 ## Request information about windows from Winger
 
-Winger manages and stores certain data associated with windows; this data can be accessed by other extensions via this API.
+Winger manages and stores certain data associated with windows; this data can be accessed by other extensions via this API. Let's look at some examples first, then an explanation in detail on how to use the API.
 
 ### Examples
 
