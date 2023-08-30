@@ -8,7 +8,7 @@ Low-value features and cruft were shed e.g. showing the titles of active tabs of
 
 To reduce unnecessary complexity, some options are no more e.g. you had a choice between allow, disallow and partially allow sending/bringing pinned tabs – now it's just allow, same as native pinned tab behaviour. ~~Options to remove every panel button are gone (meaning no minimalist panel; let me know if you miss it)~~\*, but so are the less-frequently-used edit and settings buttons.
 
-*\*Update v2.0.1: Options to toggle send/bring buttons are back by request.*
+_\*Update v2.0.1: Options to toggle send/bring buttons are back by request._
 
 Many things behind the scenes are also done more efficiently. The most obvious one is that the popup panel now renders (and opens) considerably faster than before.
 
@@ -38,7 +38,7 @@ Early in Winger 2.0's development, I came up with `/pop` for creating new window
 
 TODO: There are tentative plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
 
-Update v2.2.0: GUI method is not pursued, but ability to name the windows these commands create has been added.
+_Update v2.2.0: GUI method is not pursued, but ability to name the windows these commands create has been added._
 
 ### Preserve row order between sessions
 
