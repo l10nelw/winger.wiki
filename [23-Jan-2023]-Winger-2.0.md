@@ -10,7 +10,7 @@ To reduce unnecessary complexity, some options are no more e.g. you had a choice
 
 *\*Update v2.0.1: Options to toggle send/bring buttons are back by request.*
 
-Many things behind the scenes are also done more efficiently. The most obvious one is the popup panel that now renders (and opens) considerably faster than before.
+Many things behind the scenes are also done more efficiently. The most obvious one is that the popup panel now renders (and opens) considerably faster than before.
 
 A neater, tighter Winger is also better prepared for the future, with high-impact features and updates to come.
 
@@ -18,17 +18,17 @@ A neater, tighter Winger is also better prepared for the future, with high-impac
 
 While edit buttons are gone, other ways to enter edit mode have been improved. You now single-click the current window name rather than double-click, and you can do so via keyboard as well. The `/edit` command now has an alias `/name`, if you prefer that. Edit mode via slash command now keeps focus in the omnibox, allowing you to immediately filter windows if you want.
 
-Yup, you can now filter in edit mode.
+Yes, you can now filter in edit mode.
 
-Holding the up or down key now traverses through the names continuously, as you'd expect. Invalid or duplicate names no longer stop you in your tracks; when de-targeted they are simply reverted. Saving a valid name will indicate success so you know when it sticks. All this is hopefully a far better user experience.
+Holding the up or down key now traverses through the names continuously, as you'd expect. An invalid or duplicate name entered no longer stop you in your tracks; when de-targeted it is simply reverted. Saving a valid name will indicate success so you know when it sticks. All this is hopefully a far better user experience.
 
 ### Smarter traversal
 
-Speaking of better user experience: In a scrolling panel (with a dozen or more windows), <kbd>Up</kbd>/<kbd>Down</kbd> keys now "scroll ahead" before you reach the visible top/bottom of the list.
+Speaking of better user experience: In a scrolling panel (with a dozen or more windows), Up/Down keys now "scroll ahead" before you reach the visible top/bottom of the list.
 
 ### No more auto-naming
 
-Winger 1.x named every window, if not with a user-set name, then with a default name like "Window 1", automatically. Winger 2.0 drops this behaviour; no name from you means no name. This avoids unwanted overrides for first-time users trying out Winger who happen to use other extensions that also modify window titles.
+Winger 1.x named every window, if not with a user-set name, then with a default name like "Window 1" automatically. Winger 2.0 drops this behaviour; no name from you means no name. This avoids unwanted overrides for first-time users trying out Winger who happen to use other extensions that also modify window titles.
 
 TODO: A future version of Winger may, ideally, detect and accommodate any window titles modified by other extensions.
 
@@ -38,9 +38,11 @@ Early in Winger 2.0's development, I came up with `/pop` for creating new window
 
 TODO: There are tentative plans to add a GUI method to perform these actions, and the ability to name the new window-to-be within the same step.
 
+Update v2.2.0: GUI method is not pursued, but ability to name the windows these commands create has been added.
+
 ### Preserve row order between sessions
 
-Winger now remembers the last-focused times of windows, which are recalled after browser shutdowns and even crashes.
+Winger now remembers the the order of windows listed on the panel, surviving browser shutdowns and even crashes.
 
 ### Dark theme
 
