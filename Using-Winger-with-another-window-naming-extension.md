@@ -1,6 +1,6 @@
-Are you using another extension to name (a.k.a. label, title) your windows? Beginning v2.5.0, Winger can accommodate with some simple settings changes.
+Are you using another extension to name (a.k.a. label, title) your windows? Beginning v2.5.0, Winger can accommodate with a few settings.
 
-We should expect this other extension to use **title prefaces** &ndash; optional, persistent bits of text at the start of window titles &ndash; to help you identify your windows. Winger's popup panel can display and filter them just fine, as long as you did not name the windows via Winger.
+We should expect this other extension to use **title prefaces** &ndash; optional, persistent bits of text at the start of window titles &ndash; to help you identify your windows. Winger's popup panel can display and filter them just fine, as long as you don't name the windows via Winger.
 
 - [ ] **Show name in window title preface** &mdash; Disable this to ensure that Winger does not touch title prefaces.
 
