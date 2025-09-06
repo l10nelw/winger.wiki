@@ -1,4 +1,3 @@
-Stash property annotations
 # (This document is a work in progress)
 
 ## Introduction
