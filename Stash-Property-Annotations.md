@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Winger's *stash* action turns tabs-in-a-window into bookmarks-in-a-folder, capturing titles, urls and tab order. To capture even more information than that &ndash; the properties listed in this document &ndash; Winger adds ***property annotations*** to the respective folders and bookmarks. Winger's *unstash* action then recognises and reproduces the captured properties in the new windows and tabs accordingly.
+Winger's *stash* action turns tabs-in-a-window into bookmarks-in-a-folder, capturing titles, urls and tab order. To capture even more information than that &ndash; namely the window and tab properties listed in this document &ndash; Winger adds ***property annotations*** to the respective folders and bookmarks. Winger's *unstash* action then recognises and reproduces the captured properties in the new windows and tabs accordingly.
 
 An annotation is a **JSON-format string** that encodes one or more properties, **appended to the title** of a folder or bookmark. Not all properties need capture (obviously ones that are absent or have a false-y value), and thus not all folders and bookmarks need annotations.
 
