@@ -2,9 +2,9 @@
 
 ## Introduction
 
-Winger's *stash* action turns tabs-in-a-window into bookmarks-in-a-folder. ***Property annotations*** are how Winger captures certain properties of windows and tabs -- beyond just titles and urls -- within the respective folders and bookmarks. Winger's *unstash* action then recognises and reproduces captured properties in the new windows and tabs accordingly.
+Winger's *stash* action turns tabs-in-a-window into bookmarks-in-a-folder, capturing titles, urls and tab order. To capture even more information than that &ndash; the properties listed in this document &ndash; Winger adds ***property annotations*** to the respective folders and bookmarks. Winger's *unstash* action then recognises and reproduces the captured properties in the new windows and tabs accordingly.
 
-An annotation is a **JSON-format string** that encodes one or more properties, **appended to the title** of a folder or bookmark. Not all properties need capture (obviously ones that are absent or have a false-y value), and thus not all folders and bookmarks have annotations.
+An annotation is a **JSON-format string** that encodes one or more properties, **appended to the title** of a folder or bookmark. Not all properties need capture (obviously ones that are absent or have a false-y value), and thus not all folders and bookmarks need annotations.
 
 ## Window properties
 
@@ -33,7 +33,7 @@ The following properties are supported for **bookmark** annotations:
 	
 **This tab is its window's active tab.**
 
-Since a window can only have one active tab, if there's more than one `active`-annotated bookmark inside a folder, only the last one will unstash into the active tab.
+Since a window can only have one active tab, if there's more than one `active`-annotated bookmark inside a folder, only the last one will unstash into an active tab.
 
 ### `container`
 
@@ -41,7 +41,7 @@ Since a window can only have one active tab, if there's more than one `active`-a
 
 **This tab is in a container of this name.** If such a container doesn't exist in the current profile, Winger will automatically create one to guarantee containment.
 
-Since private windows cannot have container tabs, when an `incognito`-or-`private`-annotated folder is unstashed, `container` properties on bookmarks inside it are ignored.
+Since private windows cannot have container tabs, when an `incognito`-annotated folder is unstashed, `container` properties on bookmarks inside it are ignored.
 
 Why only capture names of containers? The actual internal tab property associated with containers, `cookieStoreId`, is only unique within a profile and therefore not portable across profiles. The most useful and portable identifying detail of a container is its name; a "Banking" container tab for example, if stashed and synced to another profile, is likely a tab you want reproduced in the other profile's own "Banking" container. 
 
@@ -53,13 +53,13 @@ e.g. `{"group":{"id":1755352783627062,"collapsed":true,"color":"orange","title":
 
 **This tab is a member of a tab group.**
 
-The `group` property requires an `id` sub-property of any value. When a folder is unstashed, all its bookmarks that share the same `group.id` value will become members of a tab group. Unlike tabs in a group, these bookmarks don't need to be adjacent to each other; they only need to be inside the same folder.
+The `group` property requires an `id` sub-property of any value. When a folder is unstashed, all its bookmarks that share the same `group.id` value will become members of a tab group. Unlike grouped tabs, these bookmarks don't need to be adjacent to each other; they only need to be inside the same folder.
 
-A multi-tab group is only fully reproduced by unstashing member bookmarks simultaneously, specifically by unstashing the containing folder. If member bookmarks are each unstashed on their own, they each produce a one-tab group.
+A multi-tab group is only fully reproduced by unstashing member bookmarks simultaneously, specifically by unstashing the containing folder. Instead, if member bookmarks are unstashed individually, they each produce a single-tab group.
 
 Optional sub-properties: The new tab group will have a collapsed state/a random color/no title, unless one of the member bookmarks has a `group.collapsed`/`group.color`/`group.title` annotation specifying `true`/a color/a title. If more than one annotation per sub-property is found, the last one will take effect for that sub-property.
 
-Winger uses the original tab group's internal ID as the `group.id`'s value, and captures other sub-properties in the first member bookmark's annotation.
+Winger uses the original tab group's internal ID as the `group.id`'s value, and captures other sub-properties within the first member bookmark's annotation.
 
 ### id
 
@@ -71,7 +71,7 @@ No actual effect; nominally indicates that this tab is a "parent" (or "opener") 
 
 Sufficient uniqueness allows for `id`-and/or-`openerTabId`-annotated bookmarks to be freely moved between folders, unlikely to accidentally disrupt or join another "tab family".
 
-When unstashing a folder that has more than one bookmark with the same `id`, only the last of them will become a valid "parent". (Before v2.12.0, duplicate `id` annotations caused an error.)
+When unstashing a folder that has more than one bookmark with the same `id`, only the last of them will become a valid target as the "parent". (Before v2.12.0, duplicate `id` annotations caused an error.)
 
 See [`openerTabId`](#openerTabId) for more details.
 
