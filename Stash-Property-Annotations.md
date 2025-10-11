@@ -4,7 +4,7 @@
 
 Winger's *stash* action turns tabs-in-a-window into bookmarks-in-a-folder, capturing titles, urls and tab order. To capture even more information than that &ndash; namely the window and tab properties listed in this document &ndash; Winger adds ***property annotations*** to the respective folders and bookmarks. Winger's *unstash* action then recognises and reproduces the captured properties in the new windows and tabs accordingly.
 
-An annotation is a **JSON-format string** that encodes one or more properties, **appended to the title** of a folder or bookmark. Not all properties need capture (obviously ones that are absent or have a false-y value), and thus not all folders and bookmarks need annotations.
+An annotation is a **JSON-format string** that encodes one or more properties, **appended to the title** of a folder or bookmark. Not all properties need capture (obviously ones that are absent or have a false-y value), thus not all folders and bookmarks need annotations.
 
 ## Window properties
 
@@ -43,7 +43,7 @@ Since a window can only have one active tab, if there's more than one `active`-a
 
 Since private windows cannot have container tabs, when an `incognito`-annotated folder is unstashed, `container` properties on bookmarks inside it are ignored.
 
-Why only capture names of containers? The actual internal tab property associated with containers, `cookieStoreId`, is only unique within a profile and therefore not portable across profiles. The most useful and portable identifying detail of a container is its name; a "Banking" container tab for example, if stashed and synced to another profile, is likely a tab you want reproduced in the other profile's own "Banking" container. 
+Why capture just names of containers? The actual internal tab property associated with containers, `cookieStoreId`, is only unique within a profile and therefore not portable across profiles. The most useful and portable identifying detail of a container is its name; a "Banking" container tab for example, if stashed and synced to another profile, is likely a tab you want reproduced in the other profile's own "Banking" container. 
 
 ### `group`
 
@@ -55,7 +55,7 @@ e.g. `{"group":{"id":1755352783627062,"collapsed":true,"color":"orange","title":
 
 The `group` property requires an `id` sub-property of any value. When a folder is unstashed, all its bookmarks that share the same `group.id` value will become members of a tab group. Unlike grouped tabs, these bookmarks don't need to be adjacent to each other; they only need to be inside the same folder.
 
-A multi-tab group is only fully reproduced by unstashing member bookmarks simultaneously, specifically by unstashing the containing folder. Instead, if member bookmarks are unstashed individually, they each produce a single-tab group.
+A multi-tab group is only fully reproduced by unstashing member bookmarks simultaneously, specifically by unstashing the containing folder. If member bookmarks are unstashed individually, they each produce a single-tab group instead.
 
 Optional sub-properties: The new tab group will have a collapsed state/a random color/no title, unless one of the member bookmarks has a `group.collapsed`/`group.color`/`group.title` annotation specifying `true`/a color/a title. If more than one annotation per sub-property is found, the last one will take effect for that sub-property.
 
@@ -65,7 +65,7 @@ Winger uses the original tab group's internal ID as the `group.id`'s value, and 
 
 *(any)* e.g.`{"id":17568140614723058}`
 
-No actual effect; nominally indicates that this tab is a "parent" (or "opener") of one or more other tabs in the same window. This property serves as a target for one or more [`openerTabId`](#openerTabId)-annotated bookmarks inside the same folder. 
+No actual effect; nominally indicates that this tab is a "parent" (or "opener") of one or more other tabs in the same window. This property serves as a referential target for one or more [`openerTabId`](#openerTabId)-annotated bookmarks inside the same folder. 
 
 `id` can have any unique value. Winger generates it by taking an epoch time stamp (a number unique to a particular millisecond during the stash operation) and the tab's ID (a number unique only among all tab IDs in the current session), combining them as strings and then converting the result back into a number. (Before v2.12.0, it was a string made from combining the containing folder's ID and the tab's ID.)
 
