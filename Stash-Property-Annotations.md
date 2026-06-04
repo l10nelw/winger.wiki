@@ -57,7 +57,7 @@ The `group` property requires an `id` sub-property of any value. When a folder i
 
 A multi-tab group is only fully reproduced by unstashing member bookmarks simultaneously, specifically by unstashing the containing folder. If member bookmarks are unstashed individually, they each produce a single-tab group instead.
 
-Optional sub-properties: The new tab group will have a collapsed state/a random color/no title, unless one of the member bookmarks has a `group.collapsed`/`group.color`/`group.title` annotation specifying `true`/a color/a title. If more than one annotation per sub-property is found, the last one will take effect for that sub-property.
+Optional sub-properties: The new tab group will have an expanded state/a random color/no title, unless one of the member bookmarks has a `group.collapsed`/`group.color`/`group.title` annotation specifying `true`/a color/a title. If more than one annotation per sub-property is found, the last one will take effect for that sub-property.
 
 Winger uses the original tab group's internal ID as the `group.id`'s value, and captures other sub-properties within the first member bookmark's annotation.
 
